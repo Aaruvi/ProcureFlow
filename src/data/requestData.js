@@ -1,0 +1,36 @@
+
+export const initialRequests = [
+  {
+    id: "PR-1001",
+    itemName: "Laptop",
+    department: "IT",
+    quantity: 5,
+    estimatedPrice: 250000,
+    priority: "High",
+    status: "Pending",
+    requestedBy: "Admin",
+    requestDate: "2026-12-01",
+  },
+  {
+    id: "PR-1002",
+    itemName: "Office Chairs",
+    department: "HR",
+    quantity: 10,
+    estimatedPrice: 50000,
+    priority: "Medium",
+    status: "Approved",
+    requestedBy: "HR Manager",
+    requestDate: "2026-12-01",
+  },
+  {
+    id: "PR-1003",
+    itemName: "Printer",
+    department: "Finance",
+    quantity: 2,
+    estimatedPrice: 30000,
+    priority: "Low",
+    status: "Rejected",
+    requestedBy: "Finance Team",
+    requestDate: "2026-12-02",
+  },
+];
